@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.git/
+.gitignore
+.env
+.DS_Store
+data/datasets/
+artifacts/models/yolo_runs/
+artifacts/outputs/
+logs/
+*.log
