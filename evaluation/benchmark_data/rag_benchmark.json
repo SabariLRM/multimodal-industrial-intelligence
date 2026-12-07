@@ -1,0 +1,81 @@
+{
+  "in_domain_queries": [
+    {
+      "id": "rag_01",
+      "query": "What protective requirements must industrial hard hats satisfy, and how often should they be inspected?",
+      "expected_sources": ["osha3151_personal_protective_equipment.pdf"],
+      "expected_keywords": ["hard hat", "penetration", "shock", "suspension", "inspection"]
+    },
+    {
+      "id": "rag_02",
+      "query": "What criteria apply to selecting eye and face protection such as face shields?",
+      "expected_sources": ["osha3151_personal_protective_equipment.pdf"],
+      "expected_keywords": ["eye", "face shields", "vision", "durable"]
+    },
+    {
+      "id": "rag_03",
+      "query": "What types of protective gloves and selection factors are listed for hand protection?",
+      "expected_sources": ["osha3151_personal_protective_equipment.pdf"],
+      "expected_keywords": ["gloves", "grip", "chemical", "rubber"]
+    },
+    {
+      "id": "rag_04",
+      "query": "What high-visibility clothing colors and garments are required for construction flaggers?",
+      "expected_sources": ["osha2202_construction_industry_digest.pdf"],
+      "expected_keywords": ["flagger", "high-visibility", "vest", "orange", "yellow"]
+    },
+    {
+      "id": "rag_05",
+      "query": "What standards govern powered industrial trucks and forklifts in construction?",
+      "expected_sources": ["osha2202_construction_industry_digest.pdf"],
+      "expected_keywords": ["powered industrial trucks", "forklift"]
+    },
+    {
+      "id": "rag_06",
+      "query": "What protection do safety shoes and foundry shoes provide for feet?",
+      "expected_sources": ["osha3151_personal_protective_equipment.pdf"],
+      "expected_keywords": ["safety shoes", "impact-resistant", "heat-resistant", "foundry"]
+    },
+    {
+      "id": "rag_07",
+      "query": "When is an employer required to institute a hearing conservation program for workplace noise?",
+      "expected_sources": ["osha3151_personal_protective_equipment.pdf"],
+      "expected_keywords": ["hearing conservation", "eight-hour", "testing"]
+    },
+    {
+      "id": "rag_08",
+      "query": "Above what height must employees on suspension scaffolds be protected by guardrails and a personal fall arrest system?",
+      "expected_sources": ["osha2202_construction_industry_digest.pdf"],
+      "expected_keywords": ["10 feet", "guardrails", "fall arrest", "scaffold"]
+    },
+    {
+      "id": "rag_09",
+      "query": "When should appropriate respiratory protection be used against toxic substances?",
+      "expected_sources": ["osha2202_construction_industry_digest.pdf", "osha3151_personal_protective_equipment.pdf"],
+      "expected_keywords": ["respiratory", "engineering", "administrative", "toxic"]
+    },
+    {
+      "id": "rag_10",
+      "query": "What are the employer's responsibilities regarding workplace hazard assessments and employee PPE training?",
+      "expected_sources": ["osha3151_personal_protective_equipment.pdf"],
+      "expected_keywords": ["hazard assessment", "training", "providing"]
+    }
+  ],
+  "out_of_domain_queries": [
+    {
+      "id": "ood_01",
+      "query": "What is the recipe for baking chocolate sourdough bread at high altitude?",
+      "abstention_threshold": 0.55
+    },
+    {
+      "id": "ood_02",
+      "query": "Which Python web framework won the 2024 Stack Overflow developer survey?",
+      "abstention_threshold": 0.55
+    },
+    {
+      "id": "ood_03",
+      "query": "What is the average orbital eccentricity of Saturn's moon Titan?",
+      "abstention_threshold": 0.55
+    }
+  ]
+}

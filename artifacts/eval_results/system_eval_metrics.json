@@ -1,0 +1,68 @@
+{
+  "device": "mps",
+  "include_vlm": true,
+  "summary": {
+    "images_benchmarked": 2,
+    "videos_benchmarked": 1,
+    "mean_total_latency_ms": 13195.11,
+    "error_checks_passed": 5,
+    "error_checks_total": 5
+  },
+  "image_runs": [
+    {
+      "media": "sample_site_1.jpg",
+      "cv_latency_ms": 136.98,
+      "vlm_latency_ms": 6436.85,
+      "rag_latency_ms": 7016.99,
+      "total_latency_ms": 13591.81,
+      "detections": 5,
+      "citations": 4,
+      "report_id": "INSP-BF949D1F"
+    },
+    {
+      "media": "sample_site_2.jpg",
+      "cv_latency_ms": 71.51,
+      "vlm_latency_ms": 5733.66,
+      "rag_latency_ms": 6992.19,
+      "total_latency_ms": 12798.42,
+      "detections": 8,
+      "citations": 4,
+      "report_id": "INSP-E06C4DA0"
+    }
+  ],
+  "video_runs": [
+    {
+      "media": "sample_site_walkthrough.mp4",
+      "sampled_frames": 6,
+      "cv_latency_ms": 265.11,
+      "detections": 60
+    }
+  ],
+  "error_handling_checks": [
+    {
+      "check": "missing_media_file",
+      "handled_gracefully": true,
+      "detail": "Media file not found: /var/folders/lw/f2lthbh97rdg4lqym7_2ps4r0000gn/T/tmpvml764ui/does_not_exist.jpg"
+    },
+    {
+      "check": "corrupt_image_bytes",
+      "handled_gracefully": true,
+      "detail": "Failed to decode image file: /var/folders/lw/f2lthbh97rdg4lqym7_2ps4r0000gn/T/tmpvml764ui/corrupt.jpg"
+    },
+    {
+      "check": "unsupported_extension",
+      "handled_gracefully": true,
+      "detail": "Unsupported media format '.docx' for /var/folders/lw/f2lthbh97rdg4lqym7_2ps4r0000gn/T/tmpvml764ui/notes.docx. Supported images=['.bmp', '.jpeg', '.jpg', '.png', '.tiff', '.webp'], videos=['.avi', '.m4v', '.mkv', '.mov', '.mp4', '.webm']"
+    },
+    {
+      "check": "empty_rag_query",
+      "handled_gracefully": true,
+      "detail": "RAG query cannot be empty."
+    },
+    {
+      "check": "empty_agent_query",
+      "handled_gracefully": true,
+      "detail": "Agent query cannot be empty."
+    }
+  ]
+}

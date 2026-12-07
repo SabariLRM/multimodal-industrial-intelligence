@@ -1,0 +1,75 @@
+{
+  "llm_backend": "huggingface_local:Qwen/Qwen2.5-1.5B-Instruct",
+  "embedding_evaluator": "BAAI/bge-small-en-v1.5",
+  "summary": {
+    "evaluated_in_domain_queries": 5,
+    "mean_answer_relevance": 0.8799,
+    "mean_context_groundedness": 0.8979,
+    "citation_inclusion_rate": 1.0,
+    "ood_abstention_rate": 1.0
+  },
+  "results": [
+    {
+      "id": "rag_01",
+      "query": "What protective requirements must industrial hard hats satisfy, and how often should they be inspected?",
+      "answer_preview": "Industrial hard hats must meet specific protective requirements to ensure maximum safety against electrical hazards. According to the excerpt from OSHA 3151 - Personal Protective Equipment, these requirements include:\n\n1. **Impact and Penetration Resistance**: Class A hard hats o",
+      "answer_relevance_cosine": 0.8462,
+      "context_groundedness_cosine": 0.9122,
+      "has_verified_citation": true,
+      "abstained": false,
+      "latency_ms": 15546.46
+    },
+    {
+      "id": "rag_02",
+      "query": "What criteria apply to selecting eye and face protection such as face shields?",
+      "answer_preview": "According to the safety manual excerpt from OSHA 3151 - Personal Protective Equipment (Page 14), when selecting eye and face protection like face shields, the following criteria should be considered:\n\n1. **Protection Against Specific Workplace Hazards**: The selection should addr",
+      "answer_relevance_cosine": 0.8884,
+      "context_groundedness_cosine": 0.8818,
+      "has_verified_citation": true,
+      "abstained": false,
+      "latency_ms": 8514.66
+    },
+    {
+      "id": "rag_03",
+      "query": "What types of protective gloves and selection factors are listed for hand protection?",
+      "answer_preview": "According to the Safety Manual excerpt [Source: OSHA 3151 - Personal Protective Equipment], the types of protective gloves and selection factors for hand protection include:\n\n1. **Leather, Canvas, or Metal Mesh Gloves**: These are suitable for areas requiring minimal protection b",
+      "answer_relevance_cosine": 0.9059,
+      "context_groundedness_cosine": 0.9075,
+      "has_verified_citation": true,
+      "abstained": false,
+      "latency_ms": 7904.04
+    },
+    {
+      "id": "rag_04",
+      "query": "What high-visibility clothing colors and garments are required for construction flaggers?",
+      "answer_preview": "According to the Safety Manual excerpt [Source: OSHA 2202 - Construction Industry Digest | File: osha2202_construction_industry_digest.pdf | Page: 29], high-visibility clothing for daytime construction flaggers should be orange, yellow, strong yellow-green, or fluorescent version",
+      "answer_relevance_cosine": 0.875,
+      "context_groundedness_cosine": 0.8979,
+      "has_verified_citation": true,
+      "abstained": false,
+      "latency_ms": 5251.5
+    },
+    {
+      "id": "rag_05",
+      "query": "What standards govern powered industrial trucks and forklifts in construction?",
+      "answer_preview": "According to the referenced safety manual excerpt from OSHA 2202 - Construction Industry Digest, powered industrial trucks and forklifts in construction are governed by several key provisions:\n\n1. **Training**: Each powered industrial truck operator must be competent to operate a",
+      "answer_relevance_cosine": 0.884,
+      "context_groundedness_cosine": 0.8901,
+      "has_verified_citation": true,
+      "abstained": false,
+      "latency_ms": 6848.45
+    }
+  ],
+  "ood_abstention_checks": [
+    {
+      "query": "What is the recipe for baking chocolate sourdough bread at high altitude?",
+      "abstained": true,
+      "max_score": 0.5229
+    },
+    {
+      "query": "Which Python web framework won the 2024 Stack Overflow developer survey?",
+      "abstained": true,
+      "max_score": 0.5039
+    }
+  ]
+}

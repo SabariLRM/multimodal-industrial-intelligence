@@ -1,0 +1,391 @@
+{
+  "benchmark_file": "/Users/user45/Documents/mof feature extractor model/industrial-safety-copilot/evaluation/benchmark_data/rag_benchmark.json",
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "summary": {
+    "primary_strategy": "similarity",
+    "top_k": 4,
+    "mean_recall_at_k": 1.0,
+    "mean_precision_at_k": 0.825,
+    "mrr": 0.95,
+    "citation_correctness": 1.0,
+    "abstention_accuracy": 1.0
+  },
+  "strategies": {
+    "similarity": {
+      "top_k": 4,
+      "mean_recall_at_k": 1.0,
+      "mean_precision_at_k": 0.825,
+      "mrr": 0.95,
+      "citation_correctness": 1.0,
+      "abstention_accuracy": 1.0,
+      "mean_retrieval_latency_ms": 15.1,
+      "per_query": [
+        {
+          "id": "rag_01",
+          "query": "What protective requirements must industrial hard hats satisfy, and how often should they be inspected?",
+          "recall_at_k": 1.0,
+          "precision_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "citation_valid": true,
+          "top_score": 0.7933,
+          "top_sources": [
+            "osha3151_personal_protective_equipment.pdf:p.19",
+            "osha3151_personal_protective_equipment.pdf:p.20",
+            "osha3151_personal_protective_equipment.pdf:p.19",
+            "osha3151_personal_protective_equipment.pdf:p.18"
+          ],
+          "latency_ms": 22.95
+        },
+        {
+          "id": "rag_02",
+          "query": "What criteria apply to selecting eye and face protection such as face shields?",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.75,
+          "reciprocal_rank": 1.0,
+          "citation_valid": true,
+          "top_score": 0.8277,
+          "top_sources": [
+            "osha3151_personal_protective_equipment.pdf:p.13",
+            "osha3151_personal_protective_equipment.pdf:p.13",
+            "osha3151_personal_protective_equipment.pdf:p.14",
+            "osha2202_construction_industry_digest.pdf:p.25"
+          ],
+          "latency_ms": 17.47
+        },
+        {
+          "id": "rag_03",
+          "query": "What types of protective gloves and selection factors are listed for hand protection?",
+          "recall_at_k": 1.0,
+          "precision_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "citation_valid": true,
+          "top_score": 0.819,
+          "top_sources": [
+            "osha3151_personal_protective_equipment.pdf:p.24",
+            "osha3151_personal_protective_equipment.pdf:p.25",
+            "osha3151_personal_protective_equipment.pdf:p.10",
+            "osha3151_personal_protective_equipment.pdf:p.24"
+          ],
+          "latency_ms": 15.62
+        },
+        {
+          "id": "rag_04",
+          "query": "What high-visibility clothing colors and garments are required for construction flaggers?",
+          "recall_at_k": 1.0,
+          "precision_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "citation_valid": true,
+          "top_score": 0.8,
+          "top_sources": [
+            "osha2202_construction_industry_digest.pdf:p.29",
+            "osha2202_construction_industry_digest.pdf:p.60",
+            "osha2202_construction_industry_digest.pdf:p.6",
+            "osha2202_construction_industry_digest.pdf:p.7"
+          ],
+          "latency_ms": 16.48
+        },
+        {
+          "id": "rag_05",
+          "query": "What standards govern powered industrial trucks and forklifts in construction?",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "citation_valid": true,
+          "top_score": 0.7824,
+          "top_sources": [
+            "osha2202_construction_industry_digest.pdf:p.47",
+            "osha2202_construction_industry_digest.pdf:p.6",
+            "osha2202_construction_industry_digest.pdf:p.7",
+            "osha2202_construction_industry_digest.pdf:p.47"
+          ],
+          "latency_ms": 19.99
+        },
+        {
+          "id": "rag_06",
+          "query": "What protection do safety shoes and foundry shoes provide for feet?",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.75,
+          "reciprocal_rank": 1.0,
+          "citation_valid": true,
+          "top_score": 0.8871,
+          "top_sources": [
+            "osha3151_personal_protective_equipment.pdf:p.23",
+            "osha3151_personal_protective_equipment.pdf:p.23",
+            "osha3151_personal_protective_equipment.pdf:p.22",
+            "osha3151_personal_protective_equipment.pdf:p.22"
+          ],
+          "latency_ms": 14.92
+        },
+        {
+          "id": "rag_07",
+          "query": "When is an employer required to institute a hearing conservation program for workplace noise?",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.5,
+          "reciprocal_rank": 0.5,
+          "citation_valid": true,
+          "top_score": 0.8194,
+          "top_sources": [
+            "osha2202_construction_industry_digest.pdf:p.36",
+            "osha3151_personal_protective_equipment.pdf:p.33",
+            "osha2202_construction_industry_digest.pdf:p.36",
+            "osha3151_personal_protective_equipment.pdf:p.35"
+          ],
+          "latency_ms": 12.05
+        },
+        {
+          "id": "rag_08",
+          "query": "Above what height must employees on suspension scaffolds be protected by guardrails and a personal fall arrest system?",
+          "recall_at_k": 1.0,
+          "precision_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "citation_valid": true,
+          "top_score": 0.9011,
+          "top_sources": [
+            "osha2202_construction_industry_digest.pdf:p.58",
+            "osha2202_construction_industry_digest.pdf:p.54",
+            "osha2202_construction_industry_digest.pdf:p.27",
+            "osha2202_construction_industry_digest.pdf:p.26"
+          ],
+          "latency_ms": 10.8
+        },
+        {
+          "id": "rag_09",
+          "query": "When should appropriate respiratory protection be used against toxic substances?",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.75,
+          "reciprocal_rank": 1.0,
+          "citation_valid": true,
+          "top_score": 0.7912,
+          "top_sources": [
+            "osha2202_construction_industry_digest.pdf:p.51",
+            "osha2202_construction_industry_digest.pdf:p.51",
+            "osha2202_construction_industry_digest.pdf:p.31",
+            "osha2202_construction_industry_digest.pdf:p.68"
+          ],
+          "latency_ms": 13.14
+        },
+        {
+          "id": "rag_10",
+          "query": "What are the employer's responsibilities regarding workplace hazard assessments and employee PPE training?",
+          "recall_at_k": 1.0,
+          "precision_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "citation_valid": true,
+          "top_score": 0.8957,
+          "top_sources": [
+            "osha3151_personal_protective_equipment.pdf:p.6",
+            "osha3151_personal_protective_equipment.pdf:p.5",
+            "osha3151_personal_protective_equipment.pdf:p.11",
+            "osha3151_personal_protective_equipment.pdf:p.10"
+          ],
+          "latency_ms": 7.57
+        }
+      ],
+      "abstention_checks": [
+        {
+          "query": "What is the recipe for baking chocolate sourdough bread at high altitude?",
+          "max_score": 0.5229,
+          "abstained": true
+        },
+        {
+          "query": "Which Python web framework won the 2024 Stack Overflow developer survey?",
+          "max_score": 0.5039,
+          "abstained": true
+        },
+        {
+          "query": "What is the average orbital eccentricity of Saturn's moon Titan?",
+          "max_score": 0.4881,
+          "abstained": true
+        }
+      ]
+    },
+    "mmr": {
+      "top_k": 4,
+      "mean_recall_at_k": 0.8383,
+      "mean_precision_at_k": 0.675,
+      "mrr": 0.9333,
+      "citation_correctness": 1.0,
+      "abstention_accuracy": 1.0,
+      "mean_retrieval_latency_ms": 35.31,
+      "per_query": [
+        {
+          "id": "rag_01",
+          "query": "What protective requirements must industrial hard hats satisfy, and how often should they be inspected?",
+          "recall_at_k": 0.8,
+          "precision_at_k": 0.75,
+          "reciprocal_rank": 1.0,
+          "citation_valid": true,
+          "top_score": 0.7933,
+          "top_sources": [
+            "osha3151_personal_protective_equipment.pdf:p.19",
+            "osha3151_personal_protective_equipment.pdf:p.18",
+            "osha3151_personal_protective_equipment.pdf:p.42",
+            "osha3151_personal_protective_equipment.pdf:p.18"
+          ],
+          "latency_ms": 40.28
+        },
+        {
+          "id": "rag_02",
+          "query": "What criteria apply to selecting eye and face protection such as face shields?",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.75,
+          "reciprocal_rank": 1.0,
+          "citation_valid": true,
+          "top_score": 0.8277,
+          "top_sources": [
+            "osha3151_personal_protective_equipment.pdf:p.13",
+            "osha3151_personal_protective_equipment.pdf:p.14",
+            "osha3151_personal_protective_equipment.pdf:p.4",
+            "osha3151_personal_protective_equipment.pdf:p.13"
+          ],
+          "latency_ms": 44.68
+        },
+        {
+          "id": "rag_03",
+          "query": "What types of protective gloves and selection factors are listed for hand protection?",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.75,
+          "reciprocal_rank": 1.0,
+          "citation_valid": true,
+          "top_score": 0.819,
+          "top_sources": [
+            "osha3151_personal_protective_equipment.pdf:p.24",
+            "osha3151_personal_protective_equipment.pdf:p.10",
+            "osha3151_personal_protective_equipment.pdf:p.25",
+            "osha3151_personal_protective_equipment.pdf:p.42"
+          ],
+          "latency_ms": 34.77
+        },
+        {
+          "id": "rag_04",
+          "query": "What high-visibility clothing colors and garments are required for construction flaggers?",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.75,
+          "reciprocal_rank": 1.0,
+          "citation_valid": true,
+          "top_score": 0.8,
+          "top_sources": [
+            "osha2202_construction_industry_digest.pdf:p.29",
+            "osha2202_construction_industry_digest.pdf:p.7",
+            "osha3151_personal_protective_equipment.pdf:p.32",
+            "osha2202_construction_industry_digest.pdf:p.60"
+          ],
+          "latency_ms": 32.27
+        },
+        {
+          "id": "rag_05",
+          "query": "What standards govern powered industrial trucks and forklifts in construction?",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "citation_valid": true,
+          "top_score": 0.7824,
+          "top_sources": [
+            "osha2202_construction_industry_digest.pdf:p.47",
+            "osha2202_construction_industry_digest.pdf:p.39",
+            "osha2202_construction_industry_digest.pdf:p.6",
+            "osha2202_construction_industry_digest.pdf:p.58"
+          ],
+          "latency_ms": 34.44
+        },
+        {
+          "id": "rag_06",
+          "query": "What protection do safety shoes and foundry shoes provide for feet?",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.75,
+          "reciprocal_rank": 1.0,
+          "citation_valid": true,
+          "top_score": 0.8871,
+          "top_sources": [
+            "osha3151_personal_protective_equipment.pdf:p.23",
+            "osha3151_personal_protective_equipment.pdf:p.22",
+            "osha3151_personal_protective_equipment.pdf:p.23",
+            "osha3151_personal_protective_equipment.pdf:p.5"
+          ],
+          "latency_ms": 32.56
+        },
+        {
+          "id": "rag_07",
+          "query": "When is an employer required to institute a hearing conservation program for workplace noise?",
+          "recall_at_k": 0.3333,
+          "precision_at_k": 0.25,
+          "reciprocal_rank": 0.3333,
+          "citation_valid": true,
+          "top_score": 0.8194,
+          "top_sources": [
+            "osha2202_construction_industry_digest.pdf:p.36",
+            "osha2202_construction_industry_digest.pdf:p.29",
+            "osha3151_personal_protective_equipment.pdf:p.33",
+            "osha2202_construction_industry_digest.pdf:p.45"
+          ],
+          "latency_ms": 32.43
+        },
+        {
+          "id": "rag_08",
+          "query": "Above what height must employees on suspension scaffolds be protected by guardrails and a personal fall arrest system?",
+          "recall_at_k": 1.0,
+          "precision_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "citation_valid": true,
+          "top_score": 0.9011,
+          "top_sources": [
+            "osha2202_construction_industry_digest.pdf:p.58",
+            "osha2202_construction_industry_digest.pdf:p.27",
+            "osha2202_construction_industry_digest.pdf:p.54",
+            "osha2202_construction_industry_digest.pdf:p.26"
+          ],
+          "latency_ms": 34.89
+        },
+        {
+          "id": "rag_09",
+          "query": "When should appropriate respiratory protection be used against toxic substances?",
+          "recall_at_k": 0.25,
+          "precision_at_k": 0.25,
+          "reciprocal_rank": 1.0,
+          "citation_valid": true,
+          "top_score": 0.7912,
+          "top_sources": [
+            "osha2202_construction_industry_digest.pdf:p.51",
+            "osha3151_personal_protective_equipment.pdf:p.11",
+            "osha2202_construction_industry_digest.pdf:p.68",
+            "osha3151_personal_protective_equipment.pdf:p.33"
+          ],
+          "latency_ms": 37.89
+        },
+        {
+          "id": "rag_10",
+          "query": "What are the employer's responsibilities regarding workplace hazard assessments and employee PPE training?",
+          "recall_at_k": 1.0,
+          "precision_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "citation_valid": true,
+          "top_score": 0.8957,
+          "top_sources": [
+            "osha3151_personal_protective_equipment.pdf:p.6",
+            "osha3151_personal_protective_equipment.pdf:p.11",
+            "osha3151_personal_protective_equipment.pdf:p.5",
+            "osha3151_personal_protective_equipment.pdf:p.10"
+          ],
+          "latency_ms": 28.91
+        }
+      ],
+      "abstention_checks": [
+        {
+          "query": "What is the recipe for baking chocolate sourdough bread at high altitude?",
+          "max_score": 0.5229,
+          "abstained": true
+        },
+        {
+          "query": "Which Python web framework won the 2024 Stack Overflow developer survey?",
+          "max_score": 0.5039,
+          "abstained": true
+        },
+        {
+          "query": "What is the average orbital eccentricity of Saturn's moon Titan?",
+          "max_score": 0.4881,
+          "abstained": true
+        }
+      ]
+    }
+  }
+}

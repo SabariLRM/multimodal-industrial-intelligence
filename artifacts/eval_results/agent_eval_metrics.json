@@ -1,0 +1,98 @@
+{
+  "llm_backend": "huggingface_local:Qwen/Qwen2.5-1.5B-Instruct",
+  "summary": {
+    "total_scenarios": 6,
+    "tool_selection_accuracy": 1.0,
+    "execution_success_rate": 1.0,
+    "mean_latency_ms": 21138.09
+  },
+  "scenarios": [
+    {
+      "id": "agent_01_rag_lookup",
+      "query": "What does OSHA say about protective helmets and head protection requirements?",
+      "expected_any_tools": [
+        "retrieve_safety_procedures"
+      ],
+      "actual_tools_called": [
+        "retrieve_safety_procedures"
+      ],
+      "tool_selection_correct": true,
+      "execution_success": true,
+      "latency_ms": 20447.33,
+      "final_answer_preview": "According to the Safety Manual Excerpts, all employees in certain occupational settings must wear head protection due to the risk of falling objects striking their heads or bumping into fixed objects like exposed pipes o"
+    },
+    {
+      "id": "agent_02_ppe_detection",
+      "query": "Detect workers and PPE items (helmets, vests) in this attached image.",
+      "expected_any_tools": [
+        "detect_ppe_objects"
+      ],
+      "actual_tools_called": [
+        "detect_ppe_objects"
+      ],
+      "tool_selection_correct": true,
+      "execution_success": true,
+      "latency_ms": 10708.07,
+      "final_answer_preview": "The image contains 5 instances of glasses, which are considered PPE items. No workers were detected at the specified confidence threshold. The presence of these glasses indicates that there is likely some form of persona"
+    },
+    {
+      "id": "agent_03_media_metadata",
+      "query": "Inspect the media properties, resolution, and format of the attached file.",
+      "expected_any_tools": [
+        "analyze_industrial_media",
+        "detect_ppe_objects"
+      ],
+      "actual_tools_called": [
+        "analyze_industrial_media"
+      ],
+      "tool_selection_correct": true,
+      "execution_success": true,
+      "latency_ms": 7486.59,
+      "final_answer_preview": "The attached media is a single-frame image. Here are its details:\n\n- **Media Type**: Image\n- **Width**: 2048 pixels\n- **Height**: 1360 pixels\n- **FPS**: 0.0 frames per second\n- **Frame Count**: 1 frame\n- **Duration**: 0 "
+    },
+    {
+      "id": "agent_04_full_report",
+      "query": "Detect PPE objects in the attached site photo, check OSHA hard hat rules, and generate an inspection report.",
+      "expected_any_tools": [
+        "generate_inspection_report",
+        "detect_ppe_objects"
+      ],
+      "actual_tools_called": [
+        "detect_ppe_objects",
+        "retrieve_safety_procedures"
+      ],
+      "tool_selection_correct": true,
+      "execution_success": true,
+      "latency_ms": 21153.14,
+      "final_answer_preview": "The PPE detection analysis has been completed successfully. Here's the summary:\n\n**Workers Detected:** None\n**PPe Items Detected:** 5 Glasses\n**Missing PPE Candidates:** No candidates found\n**Equipment Detected:** No ite"
+    },
+    {
+      "id": "agent_05_vlm_scene",
+      "query": "Use visual scene understanding to describe the workplace scene and any hazards in the attached image.",
+      "expected_any_tools": [
+        "understand_visual_scene"
+      ],
+      "actual_tools_called": [
+        "understand_visual_scene"
+      ],
+      "tool_selection_correct": true,
+      "execution_success": true,
+      "latency_ms": 39882.19,
+      "final_answer_preview": "The image describes a large, rectangular structure, likely a solar farm or a solar panel installation, set up on a flat, gravel-covered area. The structure is made up of wooden panels, which are arranged in a grid patter"
+    },
+    {
+      "id": "agent_06_explicit_report",
+      "query": "Generate a formal safety inspection report for the attached image focusing on PPE and OSHA procedures.",
+      "expected_any_tools": [
+        "generate_inspection_report"
+      ],
+      "actual_tools_called": [
+        "generate_inspection_report"
+      ],
+      "tool_selection_correct": true,
+      "execution_success": true,
+      "latency_ms": 27151.21,
+      "final_answer_preview": "**Safety Inspection Report ID:** INSP-FFFD5A0C  \n**Report Creation Date:** December 7, 2026, 6:30 PM UTC  \n\n---\n\n### Executive Summary\nThis report focuses on the visual inspection of `sample_site_1.jpg`, conducted using "
+    }
+  ]
+}
