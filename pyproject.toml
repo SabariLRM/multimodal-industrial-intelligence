@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "industrial-safety-copilot"
+version = "1.0.0"
+description = "Multimodal Industrial Safety Inspection Copilot using YOLO, VLMs, RAG, and LangChain Agents"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "Industrial Safety AI Engineer" }
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

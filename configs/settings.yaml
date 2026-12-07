@@ -1,0 +1,80 @@
+app:
+  name: "Multimodal Industrial Safety Inspection Copilot"
+  version: "1.0.0"
+  disclaimer: >-
+    AI-assisted safety predictions are advisory recommendations requiring
+    verification by a qualified EHS / safety inspector and do not constitute
+    confirmed regulatory violations.
+
+paths:
+  datasets_dir: "data/datasets"
+  manuals_dir: "data/manuals"
+  sample_media_dir: "data/sample_media"
+  vector_store_dir: "data/vector_store/safety_faiss"
+  eda_dir: "artifacts/eda"
+  models_dir: "artifacts/models"
+  outputs_dir: "artifacts/outputs"
+  eval_results_dir: "artifacts/eval_results"
+
+vision:
+  base_model: "yolo11n.pt"
+  finetuned_weights: "artifacts/models/ppe_yolo11n_best.pt"
+  image_size: 640
+  confidence_threshold: 0.35
+  iou_threshold: 0.45
+  video_sample_fps: 1.0
+  max_video_frames: 16
+  target_classes:
+    - helmet
+    - vest
+    - person
+    - gloves
+    - boots
+    - glasses
+    - mask
+    - ear-protection
+    - no-helmet
+    - no-vest
+    - no-gloves
+    - forklift
+  ppe_positive_classes:
+    - helmet
+    - vest
+    - gloves
+    - boots
+    - glasses
+    - mask
+    - ear-protection
+  ppe_concern_classes:
+    - no-helmet
+    - no-vest
+    - no-gloves
+
+vlm:
+  backend: "huggingface_local"
+  model_id: "HuggingFaceTB/SmolVLM-500M-Instruct"
+  max_new_tokens: 220
+  temperature: 0.1
+
+nlp:
+  chunk_size: 700
+  chunk_overlap: 120
+  min_chunk_chars: 80
+
+rag:
+  embedding_model_id: "BAAI/bge-small-en-v1.5"
+  top_k: 4
+  fetch_k: 12
+  score_threshold: 0.58
+  search_type: "similarity"   # similarity | mmr
+  mmr_lambda: 0.6
+
+llm:
+  backend: "huggingface_local"
+  model_id: "Qwen/Qwen2.5-1.5B-Instruct"
+  temperature: 0.1
+  max_new_tokens: 512
+
+agent:
+  max_iterations: 8
+  verbose: true

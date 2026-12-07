@@ -1,0 +1,43 @@
+# Python & Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# Environment & Secrets
+.env
+.env.local
+*.key
+*.pem
+
+# Large Data, Models & Generated Artifacts (keep structure via .gitkeep if desired)
+data/datasets/
+data/vector_store/
+data/manuals/*.pdf
+artifacts/models/yolo_runs/
+artifacts/models/*.pt
+artifacts/models/*.onnx
+artifacts/outputs/
+*.mp4
+*.avi
+*.mov
+*.pt
+*.bin
+*.safetensors
+
+# IDE & OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+logs/
+*.log
+runs/
