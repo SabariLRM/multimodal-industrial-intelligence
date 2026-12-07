@@ -1,0 +1,27 @@
+{
+  "total_images": 1000,
+  "splits": {
+    "train": 800,
+    "val": 100,
+    "test": 100
+  },
+  "total_annotations": 14863,
+  "mean_instances_per_image": 14.863,
+  "median_bbox_area_ratio": 0.00458335,
+  "sample_resolutions_wh": [
+    "1448x1086",
+    "1264x848",
+    "2048x1152",
+    "1152x2048",
+    "1536x1024",
+    "1360x2048",
+    "2048x1536",
+    "2048x1360",
+    "2048x2048"
+  ],
+  "plots": {
+    "class_distribution": "/Users/user45/Documents/mof feature extractor model/industrial-safety-copilot/artifacts/eda/class_distribution.png",
+    "bbox_statistics": "/Users/user45/Documents/mof feature extractor model/industrial-safety-copilot/artifacts/eda/bbox_statistics.png",
+    "sample_annotated_grid": "/Users/user45/Documents/mof feature extractor model/industrial-safety-copilot/artifacts/eda/sample_annotated_grid.png"
+  }
+}
